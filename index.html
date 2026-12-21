@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#101318" />
+  <meta name="description" content="RAMRIL ENGLISH — Personal digital English vocabulary and grammar knowledge archive by RAMRIL STUDIO." />
+  <title>RAMRIL ENGLISH — Digital Archive</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Application Header -->
+    <header class="app-header">
+      <div class="brand-group">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            <line x1="9" y1="7" x2="16" y2="7"></line>
+            <line x1="9" y1="11" x2="14" y2="11"></line>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">RAMRIL ENGLISH</h1>
+          <span class="brand-subtitle">RAMRIL STUDIO · DIGITAL ARCHIVE</span>
+        </div>
+      </div>
+
+      <!-- Primary Navigation -->
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <button class="nav-tab is-active" data-nav="vocabulary" id="nav-vocabulary" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h10M4 18h14"></path>
+          </svg>
+          <span>Vocabulary</span>
+          <span class="nav-count" id="nav-vocab-count">0</span>
+        </button>
+        <button class="nav-tab" data-nav="grammar" id="nav-grammar" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+          <span>Grammar</span>
+          <span class="nav-count" id="nav-grammar-count">0</span>
+        </button>
+      </nav>
+
+      <!-- Utility Menu Button -->
+      <div class="header-utils">
+        <button class="icon-btn" id="btn-utility-menu" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="Backup and settings menu" title="Backup & Settings">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+
+        <div class="utility-popover" id="utility-menu" role="menu" hidden>
+          <button class="utility-item" type="button" data-action="open-import" role="menuitem">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+            <span>Import Vocabulary JSON</span>
+          </button>
+          <button class="utility-item" type="button" data-action="open-backup" role="menuitem">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <span>Backup &amp; Restore</span>
+          </button>
+          <div class="utility-divider"></div>
+          <button class="utility-item" type="button" data-action="open-settings" role="menuitem">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>
+            <span>Settings &amp; Archive Info</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="app-main">
+      <!-- Loading Overlay for DB Init -->
+      <div class="init-loading" id="init-loading">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Loading RAMRIL ENGLISH archive…</p>
+      </div>
+
+      <!-- SECTION: VOCABULARY -->
+      <section class="section-view" id="view-vocabulary" aria-label="Vocabulary library" hidden>
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Vocabulary Archive</h2>
+            <p class="section-meta" id="vocab-status-meta">Loading entries…</p>
+          </div>
+          <div class="section-actions">
+            <button class="btn btn-secondary btn-sm" id="btn-vocab-import" type="button">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+              <span>Import JSON</span>
+            </button>
+            <button class="btn btn-primary btn-sm" id="btn-vocab-add" type="button">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              <span>Add Word</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Prominent Search + Alphabet Dropdown Control -->
+        <div class="vocab-toolbar">
+          <div class="search-row">
+            <div class="search-field-wrap">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="vocab-search-input"
+                class="input search-input"
+                placeholder="Search English or Vietnamese (e.g. ability, khả năng, adj)…"
+                autocomplete="off"
+                spellcheck="false"
+                aria-label="Search vocabulary in English and Vietnamese"
+              />
+              <button class="search-clear" id="btn-search-clear" type="button" aria-label="Clear search" hidden>&times;</button>
+            </div>
+
+            <!-- Compact Alphabet Dropdown Trigger -->
+            <div class="alpha-dropdown-wrap">
+              <button
+                class="btn btn-secondary alpha-trigger"
+                id="btn-alpha-dropdown"
+                type="button"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="alpha-popover"
+                title="Browse A–Z sections"
+              >
+                <span class="alpha-current-label" id="alpha-current-label">All</span>
+                <svg class="triangle-icon" width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+                  <path d="M2 4l4 5 4-5H2z"></path>
+                </svg>
+              </button>
+
+              <div class="alpha-popover" id="alpha-popover" hidden>
+                <div class="alpha-popover-head">
+                  <span class="alpha-popover-title">Alphabet Index</span>
+                  <button class="link-btn" id="btn-alpha-all" type="button">Show All (A–Z)</button>
+                </div>
+                <div class="alpha-slider-row">
+                  <span class="alpha-slider-bound">A</span>
+                  <input
+                    type="range"
+                    id="alpha-slider"
+                    class="alpha-slider"
+                    min="0"
+                    max="25"
+                    step="1"
+                    value="0"
+                    aria-label="Slide through alphabet letters A to Z"
+                  />
+                  <span class="alpha-slider-bound">Z</span>
+                  <span class="alpha-slider-indicator" id="alpha-slider-indicator">A</span>
+                </div>
+                <div class="alpha-grid" id="alpha-grid" role="group" aria-label="Select letter"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Active Filter Bar -->
+          <div class="active-filter-bar" id="vocab-filter-bar" hidden>
+            <span class="filter-chip" id="filter-chip-letter" hidden></span>
+            <span class="filter-chip filter-chip-cyan" id="filter-chip-query" hidden></span>
+            <button class="link-btn" id="btn-reset-filters" type="button">Return to full archive</button>
+          </div>
+        </div>
+
+        <!-- Vocabulary List Container -->
+        <div class="vocab-content" id="vocab-content"></div>
+      </section>
+
+      <!-- SECTION: GRAMMAR -->
+      <section class="section-view" id="view-grammar" aria-label="Grammar library" hidden>
+        <div class="section-header">
+          <div class="grammar-title-row">
+            <div>
+              <h2 class="section-title">Grammar Archive</h2>
+              <p class="section-meta" id="grammar-status-meta">3 core categories · structured reference</p>
+            </div>
+            <button class="btn btn-secondary btn-icon-label" id="btn-notation-toggle" type="button" aria-expanded="false" aria-controls="notation-panel" title="Grammar notation reference">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+              <span>Notation</span>
+            </button>
+          </div>
+          <div class="section-actions">
+            <button class="btn btn-primary btn-sm" id="btn-grammar-add" type="button">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              <span>Add Record</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Exactly 3 Grammar Categories -->
+        <div class="category-tabs" role="tablist" aria-label="Grammar categories">
+          <button class="cat-tab is-active" data-cat="tenses" role="tab" aria-selected="true" type="button">
+            <span>12 Tenses</span>
+            <span class="cat-count" id="cat-count-tenses">0</span>
+          </button>
+          <button class="cat-tab" data-cat="transformation" role="tab" aria-selected="false" type="button">
+            <span>Sentence Transformation</span>
+            <span class="cat-count" id="cat-count-transformation">0</span>
+          </button>
+          <button class="cat-tab" data-cat="other" role="tab" aria-selected="false" type="button">
+            <span>Other Grammar</span>
+            <span class="cat-count" id="cat-count-other">0</span>
+          </button>
+        </div>
+
+        <!-- Grammar Content Container -->
+        <div class="grammar-content" id="grammar-content"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <span>RAMRIL ENGLISH · Personal Knowledge Archive</span>
+      <span>Local IndexedDB Storage · Offline Ready</span>
+    </footer>
+  </div>
+
+  <!-- Notation Overlay / Side Panel -->
+  <div class="panel-backdrop" id="notation-backdrop" hidden></div>
+  <aside class="side-panel" id="notation-panel" role="dialog" aria-modal="true" aria-labelledby="notation-title" hidden>
+    <div class="side-panel-header">
+      <div>
+        <h3 id="notation-title">Grammar Notation Reference</h3>
+        <p class="muted-text">Standard symbols used consistently across all Grammar sections</p>
+      </div>
+      <button class="icon-btn" id="btn-notation-close" type="button" aria-label="Close notation panel">&times;</button>
+    </div>
+    <div class="side-panel-body" id="notation-body"></div>
+  </aside>
+
+  <!-- Generic Modal Host -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal" id="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <h3 id="modal-title">Dialog</h3>
+        <button class="icon-btn" id="btn-modal-close" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts (ordered cleanly for static GitHub Pages compatibility) -->
+  <script src="js/seed-data.js"></script>
+  <script src="js/database.js"></script>
+  <script src="js/notation.js"></script>
+  <script src="js/vocabulary-search.js"></script>
+  <script src="js/vocabulary-import.js"></script>
+  <script src="js/vocabulary.js"></script>
+  <script src="js/grammar-editor.js"></script>
+  <script src="js/grammar.js"></script>
+  <script src="js/backup.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
