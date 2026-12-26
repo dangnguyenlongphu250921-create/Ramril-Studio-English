@@ -11,6 +11,7 @@
     const gramEl = document.getElementById("view-grammar");
     if (vocabEl) vocabEl.hidden = activeSection !== "vocabulary";
     if (gramEl) gramEl.hidden = activeSection !== "grammar";
+    window.RamrilAnimations?.triggerCrossfade(activeSection === "vocabulary" ? vocabEl : gramEl);
 
     document.querySelectorAll(".nav-tab").forEach((btn) => {
       btn.classList.toggle("is-active", btn.dataset.nav === activeSection);

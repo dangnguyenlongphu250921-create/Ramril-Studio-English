@@ -213,6 +213,7 @@
     if (activeCategory === "tenses") renderTenses(container);
     else if (activeCategory === "transformation") renderTransformation(container);
     else renderOther(container);
+    window.RamrilAnimations?.observeCollection(container, ".tense-group-box, .grammar-group-title, .grammar-card, .empty-state");
   }
 
   async function reload() {
@@ -225,6 +226,8 @@
       btn.addEventListener("click", () => {
         activeCategory = btn.dataset.cat;
         selectedTenseId = null;
+        const gc = document.getElementById("grammar-content");
+        window.RamrilAnimations?.triggerCrossfade(gc);
         render();
       });
     });

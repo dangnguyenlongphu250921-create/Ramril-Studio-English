@@ -183,6 +183,7 @@
         `;
         document.getElementById("empty-reset-search")?.addEventListener("click", resetFilters);
       }
+      window.RamrilAnimations?.observeCollection(container, ".empty-state");
       return;
     }
 
@@ -206,6 +207,7 @@
         </div>
       </div>
     `).join("");
+    window.RamrilAnimations?.observeCollection(container, ".letter-heading, .vocab-card");
   }
 
   function resetFilters() {
